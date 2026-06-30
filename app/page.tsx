@@ -23,7 +23,7 @@ export default function WannerLandscaping() {
             <div className="flex flex-col md:flex-row items-center space-y-2 md:space-y-0 md:space-x-6 text-sm">
               <div className="flex items-center space-x-2">
                 <Phone className="h-4 w-4" />
-                <span>801-835-7215</span>
+                <span>+1 (801)-835-7215</span>
               </div>
               <div className="flex items-center space-x-2">
                 <Mail className="h-4 w-4" />
@@ -484,9 +484,9 @@ export default function WannerLandscaping() {
                     <Star key={i} className="h-6 w-6 fill-yellow-400 text-yellow-400" />
                   ))}
                 </div>
-                <span className="text-2xl font-bold text-gray-800">4.9</span>
+                <span className="text-2xl font-bold text-gray-800">5</span>
                 <span className="text-gray-600">out of 5 on</span>
-                <div className="bg-green-600 text-white px-3 py-1 rounded font-semibold">Trustpilot</div>
+                <div className="bg-green-600 text-white px-3 py-1 rounded font-semibold"><a href="https://trustpilot.com/review/wannerlandscaping.com" target="_blank">Trustpilot</a></div>
               </div>
               <p className="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
                 Don't just take our word for it. Here's what our satisfied customers have to say about our landscaping
@@ -664,7 +664,7 @@ export default function WannerLandscaping() {
                 />
                 <div className="absolute -bottom-6 -right-6 bg-white rounded-2xl p-6 shadow-xl border border-gray-100">
                   <div className="text-center">
-                    <div className="text-3xl font-bold text-green-600">5+</div>
+                    <div className="text-3xl font-bold text-green-600">10+</div>
                     <div className="text-gray-600 text-sm">Years Experience</div>
                   </div>
                 </div>
@@ -789,7 +789,7 @@ export default function WannerLandscaping() {
                       <MapPin className="h-6 w-6 text-green-600" />
                       <div>
                         <div className="font-semibold">Service Area</div>
-                        <div className="text-gray-600">Throughout Utah</div>
+                        <div className="text-gray-600">Only in Tooele, Utah</div>
                       </div>
                     </div>
                   </CardContent>
@@ -856,9 +856,9 @@ export default function WannerLandscaping() {
               <h4 className="text-lg font-semibold mb-4">Contact</h4>
               <div className="space-y-2 text-green-200">
                 <div>Daniel Wanner, Owner</div>
-                <div>Phone: 801-835-7215</div>
+                <div>Phone: +1 (801)-835-7215</div>
                 <div>Email: wannerlawnservices@gmail.com</div>
-                <div>Serving all of Utah</div>
+                <div>Serving in Tooele, Utah</div>
               </div>
             </div>
           </div>
