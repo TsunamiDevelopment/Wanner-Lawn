@@ -7,8 +7,9 @@ const _geist = Geist({ subsets: ["latin"] });
 const _geistMono = Geist_Mono({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: 'v0 App',
-  description: 'Created with v0',
+  title: 'Wanner Lawn Care Services | Lawn Care, Landscaping & Fencing in Utah',
+  description:
+    'Wanner Lawn Care Services (WLS) offers professional lawn care, landscaping, and fencing for residential and commercial properties throughout Utah. Free estimates.',
   generator: 'v0.app',
   icons: {
     icon: [
@@ -36,9 +37,9 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body className={`font-sans antialiased`}>
+      <body className="font-sans antialiased">
         {children}
-        <Analytics />
+        {process.env.NODE_ENV === 'production' && <Analytics />}
       </body>
     </html>
   )
